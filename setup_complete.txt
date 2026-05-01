@@ -1,5 +1,7 @@
 SETUP VERIFICATION REPORT
 
+Name: Job Adedamola Adeleke
+
 1. Tools Installed:
 - Git installed and configured
 - Conda installed (Miniconda)
@@ -17,4 +19,6 @@ SETUP VERIFICATION REPORT
 - SSH authentication working
 - Repo opened in VS Code (WSL Ubuntu)
 
-STATUS: ALL TASKS COMPLETED SUCCESSFULLY
+STATUS: ALL TASKS COMPLETED SUCCESSFULLYSETUP VERIFICATION REPORT
+
+
